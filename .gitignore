@@ -1,0 +1,4 @@
+venv/
+model/
+processed/
+*.pcap
